@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">Japmala</string>
+
+    <!-- Navigation -->
+    <string name="nav_chant">Chant</string>
+    <string name="nav_mantras">Mantras</string>
+    <string name="nav_sadhana">Sadhana</string>
+
+    <!-- Chant Screen -->
+    <string name="chant_switch_mantra">Change mantra</string>
+    <string name="chant_settings">Mala settings</string>
+    <string name="chant_undo">Undo bead</string>
+    <string name="chant_reset">Reset round</string>
+    <string name="chant_tap_anywhere_on">Tap-anywhere on</string>
+    <string name="chant_tap_anywhere_off">Tap-anywhere off</string>
+    <string name="chant_tap_hint">Tap anywhere or pull downward to count</string>
+    <string name="chant_swipe_hint">Swipe around the mala or tap center to count</string>
+    <string name="chant_mala_complete_title">Mala Complete</string>
+    <string name="chant_mala_complete_sub">Om Shanti · Round saved to Sadhana</string>
+    <string name="chant_malas_today">Today</string>
+    <string name="chant_reset_title">Reset Current Round?</string>
+    <string name="chant_reset_body">Your current bead count will return to 0. Completed malas remain safely saved in your Sadhana history.</string>
+    <string name="chant_reset_confirm">Reset</string>
+    <string name="chant_cancel">Cancel</string>
+    <string name="chant_save">Save</string>
+    <string name="chant_close">Close</string>
+
+    <!-- Ambient Spiritual Music -->
+    <string name="music_sheet_title">Spiritual Ambience</string>
+    <string name="music_sheet_subtitle">Offline sacred drones, chants &amp; temple soundscapes</string>
+    <string name="music_bar_playing">Playing · Tap to change soundscape</string>
+    <string name="music_bar_idle">Tap to choose peaceful background music</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Mala Settings</string>
+    <string name="settings_bead_material">Bead Material</string>
+    <string name="settings_beads_per_mala">Beads per Mala</string>
+    <string name="settings_custom_count">Custom</string>
+    <string name="settings_custom_beads_label">Custom bead count (9–1008)</string>
+    <string name="settings_daily_sankalpa">Daily Sankalpa (Malas/day)</string>
+    <string name="settings_toggles">Chanting Preferences</string>
+    <string name="settings_tap_mode">Tap-Anywhere Mode</string>
+    <string name="settings_tap_mode_desc">Count a bead by tapping anywhere in the chanting arena</string>
+    <string name="settings_haptics">Bead Vibration</string>
+    <string name="settings_haptics_desc">Gentle tactile pulse on each bead and Meru finish</string>
+    <string name="settings_bell">Temple Bell Chime</string>
+    <string name="settings_bell_desc">Soft synthesized brass bell when completing a mala</string>
+    <string name="settings_wake_lock">Keep Screen Awake</string>
+    <string name="settings_wake_lock_desc">Prevents display dimming during chanting</string>
+
+    <!-- Mantras Screen -->
+    <string name="mantras_title">Mantras</string>
+    <string name="mantras_subtitle">Sanskrit chants, transliteration &amp; meaning</string>
+    <string name="mantras_search_placeholder">Search mantra, deity, or meaning…</string>
+    <string name="mantras_add">Add custom mantra</string>
+    <string name="mantras_chant_this">Chant This</string>
+    <string name="mantras_active_badge">Active</string>
+    <string name="mantras_custom_badge">Custom</string>
+    <string name="mantras_edit">Edit</string>
+    <string name="mantras_delete">Delete</string>
+    <string name="mantras_empty_search">No mantras match your filter</string>
+    <string name="mantras_empty_custom">Tap + to add your personal mantra or family chant.</string>
+    <string name="mantras_delete_title">Delete Custom Mantra?</string>
+    <string name="mantras_delete_body">Past chanting sessions will remain preserved in your Sadhana history.</string>
+    <string name="mantra_meaning_label">Meaning</string>
+    <string name="mantra_recommended_label">Traditional Count</string>
+    <string name="mantra_editor_new_title">New Custom Mantra</string>
+    <string name="mantra_editor_edit_title">Edit Mantra</string>
+    <string name="mantra_field_title">Mantra Name</string>
+    <string name="mantra_field_devanagari">Devanagari Script (optional)</string>
+    <string name="mantra_field_transliteration">Transliteration / Chant Text</string>
+    <string name="mantra_field_meaning">Meaning or Intention (optional)</string>
+    <string name="mantra_field_deity">Deity / Category</string>
+    <string name="mantra_field_count">Recommended Beads</string>
+    <string name="mantra_error_required">Please enter both a name and the chant text.</string>
+
+    <!-- Sadhana Screen -->
+    <string name="sadhana_title">Sadhana</string>
+    <string name="sadhana_hero_label">Daily Practice</string>
+    <string name="sadhana_streak_days">day streak</string>
+    <string name="sadhana_best_streak">Best</string>
+    <string name="sadhana_total_malas">Total Malas</string>
+    <string name="sadhana_total_chants">Total Chants</string>
+    <string name="sadhana_goal_title">Daily Sankalpa</string>
+    <string name="sadhana_goal_edit">Adjust goal</string>
+    <string name="sadhana_goal_done">Sankalpa fulfilled today</string>
+    <string name="sadhana_chart_title">Last 7 Days</string>
+    <string name="sadhana_chart_subtitle">Completed malas per day</string>
+    <string name="sadhana_history_title">Completed Sessions</string>
+    <string name="sadhana_empty_title">Your journal awaits</string>
+    <string name="sadhana_empty_body">Complete your first round of beads on the Chant tab to record your sadhana and start your streak.</string>
+    <string name="sadhana_empty_cta">Begin Chanting</string>
+    <string name="sadhana_delete_session">Delete session</string>
+    <string name="sadhana_delete_session_title">Remove Session Log?</string>
+    <string name="sadhana_delete_session_body">This will permanently remove this entry from your local device history.</string>
+</resources>

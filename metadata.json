@@ -1,0 +1,6 @@
+{
+  "name": "Japmala",
+  "description": "An offline Hindu chanting and 108-bead japa mala app with Sanskrit mantras, transliteration, meanings, daily sankalpa goals, and local chanting streaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
